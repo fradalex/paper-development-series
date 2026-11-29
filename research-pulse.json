@@ -1,22 +1,39 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "What forms of leadership sustain open scientific collaboration when evidence remains highly uncertain?"
+      "question": "Can algorithmic coordination improve citizen-science discovery without privileging already active contributors?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "How do visual AI measures change what entrepreneurship researchers can infer about founder teams and venture contexts?"
+      "question": "Does the use of AI methods in venture evaluation reduce perceived credibility even when predictive performance improves?"
     },
     {
       "topic": "Regions and policy",
-      "question": "When do multinational subsidiaries create local knowledge spillovers, and when do they extract regional capabilities?"
+      "question": "How does the spatial distribution of data and compute infrastructure alter opportunities for regional AI innovation?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-11-26",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "What forms of leadership sustain open scientific collaboration when evidence remains highly uncertain?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "How do visual AI measures change what entrepreneurship researchers can infer about founder teams and venture contexts?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "When do multinational subsidiaries create local knowledge spillovers, and when do they extract regional capabilities?"
+        }
+      ]
+    },
     {
       "updated": "2026-11-23",
       "questions": [
