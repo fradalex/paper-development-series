@@ -1,22 +1,39 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "Can algorithmic coordination improve citizen-science discovery without privileging already active contributors?"
+      "question": "How does access to shared research infrastructure affect which institutions participate in AI-enabled science?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "Does the use of AI methods in venture evaluation reduce perceived credibility even when predictive performance improves?"
+      "question": "How does access to compute alter the boundary between upstream AI infrastructure firms and downstream application startups?"
     },
     {
       "topic": "Regions and policy",
-      "question": "How does the spatial distribution of data and compute infrastructure alter opportunities for regional AI innovation?"
+      "question": "Are place-based innovation policies more effective when they target missing capabilities or connect firms to distant ones?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-11-29",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "Can algorithmic coordination improve citizen-science discovery without privileging already active contributors?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "Does the use of AI methods in venture evaluation reduce perceived credibility even when predictive performance improves?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "How does the spatial distribution of data and compute infrastructure alter opportunities for regional AI innovation?"
+        }
+      ]
+    },
     {
       "updated": "2026-11-26",
       "questions": [
