@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "How does access to shared research infrastructure affect which institutions participate in AI-enabled science?"
+      "question": "When does national research autonomy protect scientific capacity, and when does it isolate researchers from knowledge flows?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "How does access to compute alter the boundary between upstream AI infrastructure firms and downstream application startups?"
+      "question": "What determines whether a university spin-off can turn exploratory research into an investable product strategy?"
     },
     {
       "topic": "Regions and policy",
-      "question": "Are place-based innovation policies more effective when they target missing capabilities or connect firms to distant ones?"
+      "question": "Do green transitions diversify peripheral regions or concentrate advanced activity in established hubs?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-02",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "How does access to shared research infrastructure affect which institutions participate in AI-enabled science?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "How does access to compute alter the boundary between upstream AI infrastructure firms and downstream application startups?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "Are place-based innovation policies more effective when they target missing capabilities or connect firms to distant ones?"
+        }
+      ]
+    },
     {
       "updated": "2026-11-29",
       "questions": [
