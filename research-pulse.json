@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "When does national research autonomy protect scientific capacity, and when does it isolate researchers from knowledge flows?"
+      "question": "How do geopolitical disruptions alter collaboration networks in science differently from those in technology?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "What determines whether a university spin-off can turn exploratory research into an investable product strategy?"
+      "question": "Which forms of industry–university collaboration help smaller firms absorb scientific knowledge rather than outsource R&D?"
     },
     {
       "topic": "Regions and policy",
-      "question": "Do green transitions diversify peripheral regions or concentrate advanced activity in established hubs?"
+      "question": "How do skill-related supplier networks shape the co-location of innovative firms across regions?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-05",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "When does national research autonomy protect scientific capacity, and when does it isolate researchers from knowledge flows?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "What determines whether a university spin-off can turn exploratory research into an investable product strategy?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "Do green transitions diversify peripheral regions or concentrate advanced activity in established hubs?"
+        }
+      ]
+    },
     {
       "updated": "2026-12-02",
       "questions": [
