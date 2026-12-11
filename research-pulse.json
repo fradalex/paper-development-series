@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "How do geopolitical disruptions alter collaboration networks in science differently from those in technology?"
+      "question": "Which indicators distinguish AI’s contribution to knowledge creation from faster production of routine papers?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "Which forms of industry–university collaboration help smaller firms absorb scientific knowledge rather than outsource R&D?"
+      "question": "How do supply-chain ties and skill-related suppliers affect firms’ capacity to enter new technological activities?"
     },
     {
       "topic": "Regions and policy",
-      "question": "How do skill-related supplier networks shape the co-location of innovative firms across regions?"
+      "question": "What regional indicators capture the social value of innovation when patenting and productivity miss adverse effects?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-08",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "How do geopolitical disruptions alter collaboration networks in science differently from those in technology?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "Which forms of industry–university collaboration help smaller firms absorb scientific knowledge rather than outsource R&D?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "How do skill-related supplier networks shape the co-location of innovative firms across regions?"
+        }
+      ]
+    },
     {
       "updated": "2026-12-05",
       "questions": [
