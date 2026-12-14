@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "Which indicators distinguish AI’s contribution to knowledge creation from faster production of routine papers?"
+      "question": "Are AI methods evaluated differently from conventional methods in entrepreneurship and innovation research?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "How do supply-chain ties and skill-related suppliers affect firms’ capacity to enter new technological activities?"
+      "question": "Do firms gain more from AI when they use it to search across technologies or to deepen established trajectories?"
     },
     {
       "topic": "Regions and policy",
-      "question": "What regional indicators capture the social value of innovation when patenting and productivity miss adverse effects?"
+      "question": "Can sustainable entrepreneurship measurably change environmental outcomes at the regional scale?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-11",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "Which indicators distinguish AI’s contribution to knowledge creation from faster production of routine papers?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "How do supply-chain ties and skill-related suppliers affect firms’ capacity to enter new technological activities?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "What regional indicators capture the social value of innovation when patenting and productivity miss adverse effects?"
+        }
+      ]
+    },
     {
       "updated": "2026-12-08",
       "questions": [
