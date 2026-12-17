@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "Are AI methods evaluated differently from conventional methods in entrepreneurship and innovation research?"
+      "question": "How does the framing of a research problem determine whether AI aids exploration or merely speeds up solution search?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "Do firms gain more from AI when they use it to search across technologies or to deepen established trajectories?"
+      "question": "When do environmental regulations encourage growth-oriented startups to adopt substantive green practices rather than symbolic ones?"
     },
     {
       "topic": "Regions and policy",
-      "question": "Can sustainable entrepreneurship measurably change environmental outcomes at the regional scale?"
+      "question": "How do geopolitical shocks affect international scientific cooperation differently from cross-border R&D investment?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-14",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "Are AI methods evaluated differently from conventional methods in entrepreneurship and innovation research?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "Do firms gain more from AI when they use it to search across technologies or to deepen established trajectories?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "Can sustainable entrepreneurship measurably change environmental outcomes at the regional scale?"
+        }
+      ]
+    },
     {
       "updated": "2026-12-11",
       "questions": [
