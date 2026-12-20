@@ -1,22 +1,39 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "mode": "curated",
   "bank_sha": "f0c197a7b26f7cef8ed0187712df4046ddbc426e0da396528501d64e053bd8e5",
   "questions": [
     {
       "topic": "Science and research",
-      "question": "How does the framing of a research problem determine whether AI aids exploration or merely speeds up solution search?"
+      "question": "Do AI tools shift researchers toward questions with readily available data at the expense of important unmeasured problems?"
     },
     {
       "topic": "Innovation and firms",
-      "question": "When do environmental regulations encourage growth-oriented startups to adopt substantive green practices rather than symbolic ones?"
+      "question": "How can the impact of sustainable startups be measured beyond venture growth and self-reported intentions?"
     },
     {
       "topic": "Regions and policy",
-      "question": "How do geopolitical shocks affect international scientific cooperation differently from cross-border R&D investment?"
+      "question": "When do research-security restrictions preserve strategic capacity, and when do they undermine scientific discovery?"
     }
   ],
   "archive": [
+    {
+      "updated": "2026-12-17",
+      "questions": [
+        {
+          "topic": "Science and research",
+          "question": "How does the framing of a research problem determine whether AI aids exploration or merely speeds up solution search?"
+        },
+        {
+          "topic": "Innovation and firms",
+          "question": "When do environmental regulations encourage growth-oriented startups to adopt substantive green practices rather than symbolic ones?"
+        },
+        {
+          "topic": "Regions and policy",
+          "question": "How do geopolitical shocks affect international scientific cooperation differently from cross-border R&D investment?"
+        }
+      ]
+    },
     {
       "updated": "2026-12-14",
       "questions": [
@@ -490,23 +507,6 @@
         {
           "topic": "Science and society",
           "question": "When does collaboration between public and private researchers benefit society?"
-        }
-      ]
-    },
-    {
-      "updated": "2026-09-24",
-      "questions": [
-        {
-          "topic": "AI and discovery",
-          "question": "How should we evaluate discoveries when AI helps generate hypotheses?"
-        },
-        {
-          "topic": "Innovation and firms",
-          "question": "When do new technologies help young firms compete with established firms?"
-        },
-        {
-          "topic": "Science and society",
-          "question": "Which innovation policies help spread the benefits of research across regions?"
         }
       ]
     }
