@@ -64,13 +64,23 @@ window.PDS_DATA = {
       location: "Online", link: "https://gssi-it.zoom.us/j/84646922971?pwd=t7h9GmT0stKrm4xXnhwYHAAk3gdrov.1" },
     
     { date: "2027-01-13", reminders: true, time: "14:30 CET", speaker: "Gabriela Fuentes", title: "Technological Positioning and Startup Innovation",
-      affiliation: "PhD candidate at Université Cote d'Azur",
+      affiliation: "PhD candidate at the University Cote d'Azur",
       coauthors: ["Simone Vannuccini"],
       description: "Startups operate under high uncertainty, and external shocks such as mergers and acquisitions (M&A) can provide valuable signals that inform their innovation strategies and technological positioning. While an acquisition may reveal the commercial potential of a technological area, it may also strengthen a competitor, encouraging technologically proximate startups to differentiate their offerings. This study investigates whether and how non-acquired startups reposition themselves following acquisitions, depending on their initial technological proximity to the acquired company. Using a novel dataset combining digital product launches from Product Hunt with firm-level and acquisition data from Crunchbase, we construct technological positions based on product and company descriptions using a transformer-based language model. We distinguish between two dimensions of repositioning: movement relative to the acquired company and movement relative to a startup’s own pre-acquisition technological position. We further differentiate between the technological positioning of newly introduced products (flow) and accumulated product portfolios (stock). Preliminary results indicate that highly exposed startups exhibit a larger increase in technological distance from the acquired company following an acquisition than less-exposed startups. At the same time, they exhibit a smaller change in distance from their own pre-acquisition position. These findings suggest that competitive differentiation does not necessarily entail a substantial departure from existing technological activities. By distinguishing the direction and extent of technological repositioning, this study contributes to the literature on innovation, entrepreneurial strategy, and acquisition-related competitive responses, providing insights into how startups navigate the tension between technological continuity and differentiation in response to changes in their competitive environment.",
       location: "Online", link: "https://gssi-it.zoom.us/j/84646922971?pwd=t7h9GmT0stKrm4xXnhwYHAAk3gdrov.1" },
     
-    { date: "2027-02-10", reminders: false, time: "14:30 CET", speaker: "TBD", title: "Paper discussion", description: "TBD", location: "Online"},
-    { date: "2027-03-10", reminders: false, time: "14:30 CET", speaker: "TBD", title: "Paper discussion", description: "TBD", location: "Online"},
+    { date: "2027-02-10", reminders: true, time: "14:30 CET", speaker: "Felipe Michelangeli", title: "Trust the Process: Field Studies on the Water-Energy-Food Nexus Technology Adoption",
+      affiliation: "PhD candidate at Sapienza University",
+      coauthors: [],
+      description: "TBD",
+      location: "Online", link: "https://gssi-it.zoom.us/j/84646922971?pwd=t7h9GmT0stKrm4xXnhwYHAAk3gdrov.1" },
+    
+    { date: "2027-03-10", reminders: true, time: "14:30 CET", speaker: "Francesco Suppressa", title: "Paper discussion",
+      affiliation: "Research fellow at the University of Pisa",
+      coauthors: [], 
+      description: "TBD", 
+      location: "Online", link: "https://gssi-it.zoom.us/j/84646922971?pwd=t7h9GmT0stKrm4xXnhwYHAAk3gdrov.1" },
+    
     { date: "2027-04-14", reminders: false, time: "14:30 CEST", speaker: "TBD", title: "Paper discussion", description: "TBD", location: "Online"},
     { date: "2027-05-12", reminders: false, time: "14:30 CEST", speaker: "TBD", title: "Paper discussion", description: "TBD", location: "Online"},
     { date: "2027-06-09", reminders: false, time: "14:30 CEST", speaker: "TBD", title: "Paper discussion", description: "TBD", location: "Online"},
